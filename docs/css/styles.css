@@ -655,3 +655,7 @@ img, svg { display: block; max-width: 100%; }
 
 /* sponsor line: a notch above the other descriptions (phones are set in the rule above) */
 .hero__sub { font-size: calc(var(--t-text) + 4px); }
+
+/* eligibility note: a readable measure, balanced lines, no break inside "US-based" */
+.apply__eligible { max-width: 30em; margin-inline: auto; line-height: 24px; text-wrap: balance; }
+.apply__eligible .nowrap { white-space: nowrap; }
