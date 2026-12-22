@@ -25,7 +25,7 @@
   <!-- The two display fonts are tiny (6 KB + 4 KB): preload so the headline never flashes in a fallback face -->
   <link rel="preload" href="assets/fonts/w95fa.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/pixel-operator-8.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261222b">
   <!-- Progressive enhancement flag: scroll animations only run when JS is available -->
   <script>document.documentElement.classList.add('js')</script>
 
@@ -176,7 +176,6 @@
         <div class="apply__inner reveal">
           <p class="eyebrow">Apply</p>
           <h2 class="h2" id="apply-title">Build with a human touch</h2>
-          <p class="apply__eligible">Open to undergraduate and graduate students, and <span class="nowrap">US-based</span> recent graduates (within the last 3 years).</p>
           <div class="cta">
             <p class="cta__prize"><span class="cta__amt">$15,000</span> in prizes</p>
             <a class="btn" href="apply/" data-cta="final">
@@ -184,6 +183,7 @@
               <span class="btn__label">APPLY NOW</span>
             </a>
             <p class="deadline">Deadline <time datetime="2026-12-27">Sun, Dec 27</time><span class="deadline__left" data-countdown hidden></span></p>
+            <p class="apply__faq"><a href="faq/">Read the FAQ</a></p>
           </div>
         </div>
         <figure class="venue reveal">
@@ -193,42 +193,6 @@
       </div>
     </section>
 
-    <!-- ============================== FAQ ============================== -->
-    <section class="section faq" id="faq" aria-labelledby="faq-title">
-      <div class="wrap grid">
-        <div class="faq__head reveal">
-          <p class="eyebrow">FAQ</p>
-          <h2 class="h2" id="faq-title">Good to know</h2>
-        </div>
-        <div class="faq__list reveal">
-          <details class="faq__item">
-            <summary>Who can apply?</summary>
-            <p class="faq__a">Undergraduate and graduate students, and US-based recent graduates (graduated within the last 3 years).</p>
-          </details>
-          <details class="faq__item">
-            <summary>When and where is it?</summary>
-            <p class="faq__a">Thursday, Jan 14, 2027, 10am to 5pm, at the MIT Media Lab, 3rd Floor Atrium, 75 Amherst St, Cambridge, MA.</p>
-          </details>
-          <details class="faq__item">
-            <summary>How do I apply?</summary>
-            <p class="faq__a">Press Apply. Applications close on Sun, Dec 27.</p>
-          </details>
-          <details class="faq__item">
-            <summary>What can we build?</summary>
-            <p class="faq__a">Software-only prototypes that use AI as a thinking partner and leave people more capable and in control.</p>
-          </details>
-          <details class="faq__item">
-            <summary>Which AI tools will we use?</summary>
-            <p class="faq__a">Google AI Studio and Gemini, provided in advance.</p>
-          </details>
-          <details class="faq__item">
-            <summary>How do the prizes work?</summary>
-            <p class="faq__a">$15,000 in total: $6,000, $4,000 and $2,000 for the top three teams, plus $1,000 for each of the three tracks. One cash prize per team.</p>
-          </details>
-          <p class="faq__more">More questions? <a href="mailto:aha@media.mit.edu">aha@media.mit.edu</a></p>
-        </div>
-      </div>
-    </section>
 
   </main>
 
@@ -242,7 +206,7 @@
       <a class="foot__a11y" href="https://accessibility.mit.edu/">Accessibility</a>
     </div>
     <div class="foot__end">
-      <p class="foot__help">Questions? <a href="mailto:aha@media.mit.edu">aha@media.mit.edu</a></p>
+      <p class="foot__help">Questions? <a href="faq/">FAQ</a> or <a href="mailto:aha@media.mit.edu">aha@media.mit.edu</a></p>
       <p>Human Touch hackathon, Jan 14 2027</p>
     </div>
   </footer>
